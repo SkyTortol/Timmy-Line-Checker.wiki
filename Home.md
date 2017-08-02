@@ -1,6 +1,8 @@
 # Documentation of the IOT Use Case 
 
-“Calculating the shortest waiting line and distance for a local chain”
+“Calculating the shortest waiting line and distance for a local chain.”
+
+A group project by Viktoria Bub, Cindy Schröder, Jin Su, Robert St Germain, Taufiq Sabuwala, Oliver Brown
 
 ## Introduction
 
