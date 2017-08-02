@@ -2,7 +2,7 @@
 
 “Calculating the shortest waiting line and distance for a local chain.”
 
-A group project by Viktoria Bub, Cindy Schröder, Jin Su, Robert St Germain, Taufiq Sabuwala and Oliver Brown
+A group project created by Viktoria Bub, Cindy Schröder, Jin Su, Robert St Germain, Taufiq Sabuwala and Oliver Brown
 
 ## Introduction
 
