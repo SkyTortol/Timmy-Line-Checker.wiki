@@ -54,5 +54,5 @@ The user can then drag-and-drop this marker to a desired location on the map. Af
 Place link to video here when finished
 
 ## References
-http://leafletjs.com/
-https://www.graphhopper.com/
+* http://leafletjs.com/
+* https://www.graphhopper.com/
