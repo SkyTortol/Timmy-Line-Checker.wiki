@@ -1,4 +1,4 @@
-# Documentation of the IOT Use Case 
+# Documentation of the IoT Use Case 
 
 “Calculating the shortest waiting line and distance for a local chain.”
 
