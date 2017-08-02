@@ -39,7 +39,7 @@ The calculated shortest total time to order will then be output to the Leaflet U
 
 ### Configuration Data
 
-To access the webpage we used the URL http://localhost:4567/index.html.
+To access the webpage we used the URL <http://localhost:4567/index.html>.
 
 ## Using Leaflet within a web-application
 
