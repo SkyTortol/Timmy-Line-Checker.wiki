@@ -47,6 +47,9 @@ To visualize the shortest time to acquire one's coffee it was decided to use Lea
 
 The user can then drag-and-drop this marker to a desired location on the map. After dropping the marker on the map an event is triggered, which provides the java application behind the website with the necessary latitude and longitude data to start calculating the nearest Tim Horton’s and cumulating the travel time with the approximate waiting time to determine the shortest overall time to be served at a Tim Horton’s establishment. 
 
+### Acknowledgment
+
+We would like to thank Prof. Dr.-Ing. habil. Pfisterer for his tireless efforts to help us build this application. They are greatly appreciated and we could not have succeeded without them.
 
 ## License
 
