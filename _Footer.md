@@ -1,1 +1,1 @@
-UOIT Summer School Program 2017 in cooperation with DHBW Mannheim.
+International Summer School 2017 at UOIT in cooperation with DHBW Mannheim.
