@@ -1,8 +1,8 @@
-Documentation of the IOT Use Case 
+# Documentation of the IOT Use Case 
 
 “Calculating the shortest waiting line and distance for a local chain”
 
-# Introduction
+## Introduction
 
 We are trying to determine the optimal subsection of time to acquire a hot caffeinated beverage from a local chain. In other words we are developing a system that can help people find the shortest wait time to get a Tim Hortons coffee in their hand. 
 
@@ -10,33 +10,33 @@ We are receiving data from each shop on how many phones can be detected in line 
 
 Our application offers Tim Hortons a sufficient way to improve their customer satisfaction. By integrating our application into their Tim Hortons app, every customer can check in the app for the shortest wait time to his/her coffee. No complaints over long waiting queues anymore. 
 
-Business Case
+## Business Case
 
 The Canadian students enjoy their coffee very much, and the limited time between classes often mean they are unable to get one without risking being late for their next lecture. This project will help those students by seeing which of the Tim Hortons near them has the shortest wait time and minimize the risk of missing the start of class.
 
 This service will likely be found useful by many businesses to help improve customer satisfaction, which will be elaborated further when scope is discussed.  
 
-Scope
+## Scope
 
 The service will, at the time of release of the application, be available effectively for the area of Oshawa. While it is possible to start routing from any location on the American continent, only the Tim Horton’s locations within Oshawa are accounted for, which results in a loss of effectiveness for the application when used outside of Oshawa. The Tim Horton’s locations will not be dynamically acquired at the time of release and additional locations will have to be added manually by the developers, until a dynamic acquisition of Tim Horton’s locations has been successfully implemented. In this regard it is also possible to extend the service to other types of establishments other than Tim Horton’s and even incorporate different kinds of services altogether.
 
-The Steps to Reproduce the Demo
+## The Steps to Reproduce the Demo
 
 A list of the Tim Hortons in Oshawa is loaded into the program, providing the coordinates of each location in the form of latitude and longitude.
 
 The main output of this program is the Tim Hortons’ location which requires the shortest total time for the user to place an order. This total time is calculated by combining the travel time from the user’s location to the Tim Hortons and the time it takes for the user to wait in the queue before they can place an order at the counter.
  
-Travel Time Calculation:
+### Travel Time Calculation:
 The program then obtains the user location information from the Leaflet UI, and determines the best route from the user’s location to each of the Tim Hortons using the Graphhopper API. The best route contains information such as total distance of the route and the time required to traverse the route. For this specific application the vehicle type “on foot” was selected as it best describes the user case and target demographics of the product.
 
-Wait Time Estimation:
+### Wait Time Estimation:
 For the purpose of this demo, the wait time estimation was simulated from traffic data in an attempt to mimic customer flow. For start, the traffic data is obtained from openstreetmap.org as an XML file, limited to the Oshawa region. The data is then fed into Kafka, and only selected information is extracted, i.e. positions (in latitude and longitude) of the cars, etc.
 The cartesian product of the positions of the cars and the Tim Horton locations is map reduced by the key “Tim Hortons”, determining how many vehicles are within a certain radius of each Tim Hortons, and Every vehicle represents a customer which takes 60 seconds each to complete their order.
  
 The calculated shortest total time to order will then be output to the Leaflet UI and be shown next to their corresponding Tim Hortons markers, which allows the user to make an informed choice in which Tim Hortons they should attempt to order from.
 
 
-Using Leaflet within a web-application
+## Using Leaflet within a web-application
 
 To visualize the shortest time to acquire one's coffee it was decided to use Leaflet, an open-source JavaScript Library for interactive maps. Leaflet was supposed to give our IoT application an easy to understand and simple to use interface with which to operate the application intuitively. To achieve maximum simplicity and avoid code clutter we created a simple map-layer with a focus on Oshawa and placed a movable map marker on a fixed point within the visible map. 
 
