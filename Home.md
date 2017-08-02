@@ -37,6 +37,9 @@ The cartesian product of the positions of the cars and the Tim Horton locations 
  
 The calculated shortest total time to order will then be output to the Leaflet UI and be shown next to their corresponding Tim Hortons markers, which allows the user to make an informed choice in which Tim Hortons they should attempt to order from.
 
+### Configuration Data
+
+To access the webpage we used the URL http://localhost:4567/index.html.
 
 ## Using Leaflet within a web-application
 
