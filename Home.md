@@ -20,7 +20,7 @@ This service will likely be found useful by many businesses to help improve cust
 
 ## Scope
 
-The service will, at the time of release of the application, be available effectively for the area of Oshawa. While it is possible to start routing from any location on the American continent, only the Tim Horton’s locations within Oshawa are accounted for, which results in a loss of effectiveness for the application when used outside of Oshawa. The Tim Horton’s locations will not be dynamically acquired at the time of release and additional locations will have to be added manually by the developers, until a dynamic acquisition of Tim Horton’s locations has been successfully implemented. In this regard it is also possible to extend the service to other types of establishments other than Tim Horton’s and even incorporate different kinds of services altogether.
+The service will, at the time of release of the application, be available effectively for the area of Oshawa. While it is possible to start routing from any location on the American continent, only the Tim Hortons locations within Oshawa are accounted for, which results in a loss of effectiveness for the application when used outside of Oshawa. The Tim Hortons locations will not be dynamically acquired at the time of release and additional locations will have to be added manually by the developers, until a dynamic acquisition of Tim Hortons locations has been successfully implemented. In this regard it is also possible to extend the service to other types of establishments other than Tim Hortons and even incorporate different kinds of services altogether.
 
 ## The Steps to Reproduce the Demo
 
