@@ -2,7 +2,7 @@ Documentation of the IOT Use Case
 
 “Calculating the shortest waiting line and distance for a local chain”
 
-Introduction
+# Introduction
 
 We are trying to determine the optimal subsection of time to acquire a hot caffeinated beverage from a local chain. In other words we are developing a system that can help people find the shortest wait time to get a Tim Hortons coffee in their hand. 
 
