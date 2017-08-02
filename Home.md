@@ -6,7 +6,7 @@ A group project by Viktoria Bub, Cindy Schröder, Jin Su, Robert St Germain, Tau
 
 ## Introduction
 
-We are trying to determine the optimal subsection of time to acquire a hot caffeinated beverage from a local chain. In other words we are developing a system that can help people find the shortest wait time to get a Tim Hortons coffee in their hand. 
+We are trying to determine the optimal subsection of time to acquire a hot caffeinated beverage from a local chain. In other words, we are developing a system that can help people find the shortest wait time to get a Tim Hortons coffee in their hand. 
 
 We are receiving data from each shop on how many phones can be detected in line and thus the average wait time. Combining that with the user’s location we can locate the optimal location to get a coffee the fastest.
 
