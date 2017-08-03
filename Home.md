@@ -78,7 +78,7 @@ limitations under the License.
 
 
 ## Video
-Place link to video here when finished
+https://youtu.be/wtCz0L8b778
 
 ## References
 * <http://leafletjs.com/>
